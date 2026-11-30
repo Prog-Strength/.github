@@ -4,14 +4,19 @@
 
 # Prog Strength
 
-> [!NOTE]
-> **Prog Strength was retired in November 2026.** It was taken offline on purpose,
-> to stop paying for hosting, not because anything was wrong with it.
-> progstrength.fitness no longer serves the app. Every repository here is archived as
-> read-only, and the database, media, and infrastructure state are kept in cold storage:
-> [prog-strength-archive](https://github.com/Prog-Strength/prog-strength-archive)
-> documents what is stored and how to bring it back. Built by
-> [Jimmy Wallace](https://jwall.engineering/#projects).
+> [!WARNING]
+> **Prog Strength is deprecated.** It was retired in November 2026 and taken offline on
+> purpose, to stop paying for hosting, not because anything was wrong with it.
+> progstrength.fitness no longer serves the app.
+>
+> - **Everything here is read-only.** This organization and every repository in it are archived.
+> - **Nothing was deleted.** The database, media and infrastructure state are in cold storage, and
+>   [prog-strength-archive](https://github.com/Prog-Strength/prog-strength-archive) documents
+>   what is stored and how to bring it back.
+> - **It can be revived as it is.** See [Reviving it](#reviving-it).
+>
+> Built by [Jimmy Wallace](https://github.com/jwallace145) under
+> [JWall Engineering](https://github.com/JWall-Engineering), the organization that owns the project.
 
 **An AI-native weight lifting assistant for serious lifters who care about progressive overload.**
 
@@ -118,6 +123,7 @@ The **agent** owns no per-conversation state — `/chat` is stateless, the front
 | `prog-strength-web` | Web frontend. | Next.js, TypeScript |
 | `prog-strength-mobile` *(in development)* | iOS mobile frontend. | React Native, Expo |
 | `prog-strength-infra` | Infrastructure-as-code for all environments. | (IaC) |
+| `prog-strength-archive` | What the cold archive holds, where, and how to restore it. | — |
 | `.github` | This profile and shared org-level configuration. | — |
 
 ### Why these choices
@@ -132,7 +138,21 @@ The **agent** owns no per-conversation state — `/chat` is stateless, the front
 
 ## Status
 
-Retired in November 2026. The web app, iOS beta, and backend ran in production from May to November 2026 and were then shut down to cut hosting costs. The code stays here as read-only archives, and everything needed to bring the project back is in cold storage, documented in [`prog-strength-archive`](https://github.com/Prog-Strength/prog-strength-archive).
+**Deprecated.** The web app, iOS beta, and backend ran in production from May to November 2026 and were then shut down to cut hosting costs. The code stays here as read-only archives, and the organization itself is archived.
+
+## Reviving it
+
+Everything is reversible, and nothing has to be rebuilt from memory:
+
+1. **Unarchive** the organization, then the repositories you need. Archiving only made them read-only; their code, issues and history are as they were.
+2. **Restore the data** from the cold archive. [`prog-strength-archive`](https://github.com/Prog-Strength/prog-strength-archive) lists what is kept (the database snapshots, the uploaded media, the infrastructure's last state and the name of every secret) and gives the commands to restore and verify it.
+3. **Stand the stack up again** from [`prog-strength-infra`](https://github.com/Prog-Strength/prog-strength-infra), with fresh credentials.
+
+The archive is kept by [Jaws](https://github.com/Jaws-Platform/jaws), JWall Engineering's platform, so it does not depend on this organization staying as it is.
+
+## Owner
+
+Prog Strength was built by [Jimmy Wallace](https://github.com/jwallace145) and belongs to [JWall Engineering](https://github.com/JWall-Engineering). More of the work around it is at [jwall.engineering](https://jwall.engineering/#projects).
 
 ## License
 
